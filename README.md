@@ -26,7 +26,7 @@ Students and proctors can add comments on a report, for example to ask for more 
 ## Scrum Roles and Team
 | Name | Scrum role | Development team |
 |---|---|---|
-| Esam Tarekegn | Product Owner and Developer | A |
-| Henok Mulualem | Developer | A |
-| Ephrem Tamirat | Scrum Master and Developer | B |
-| Estifanos Abebe | Developer | B |
+| Esam Tarekegn | Product Owner and Developer | Student Team |
+| Henok Mulualem | Developer | Student Team |
+| Ephrem Tamirat | Scrum Master and Developer | Proctor Team |
+| Estifanos Abebe | Developer | Proctor Team |
