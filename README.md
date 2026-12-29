@@ -24,9 +24,10 @@ When our dorm lights went out, they stayed off for about a week. We kept going t
 Students and proctors can add comments on a report, for example to ask for more details or say when someone will be in the room. Neither has to find the other in person.
 
 ## Scrum Roles and Team
-| Name | Scrum role | Development team |
-|---|---|---|
-| Esam Tarekegn | Product Owner and Developer | Student Team |
-| Henok Mulualem | Developer | Student Team |
-| Ephrem Tamirat | Scrum Master and Developer | Proctor Team |
-| Estifanos Abebe | Developer | Proctor Team |
+
+| Name | ID | Scrum role | Development team |
+|---|---|---|---|
+| Esam Tarekegn | [ID] | Product Owner and Developer | Student Team |
+| Henok Mulualem | [ETS0814/18] | Developer | Student Team |
+| Ephrem Tamirat | [ID] | Scrum Master and Developer | Proctor Team |
+| Estifanos Abebe | [ID] | Developer | Proctor Team |
