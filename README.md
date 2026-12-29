@@ -27,7 +27,7 @@ Students and proctors can add comments on a report, for example to ask for more 
 
 | Name | ID | Scrum role | Development team |
 |---|---|---|---|
-| Esam Tarekegn | ETSO579/18 | Product Owner and Developer | Student Team |
-| Henok Mulualem | ETS0814/18 | Developer | Student Team |
-| Ephrem Tamirat | ETS0570/18 | Scrum Master and Developer | Proctor Team |
-| Estifanos Abebe | ETS0582/18 | Developer | Proctor Team |
+| Esam Tarekegn | ETS 0579/18 | Product Owner and Developer | Student Team |
+| Henok Mulualem | ETS 0814/18 | Developer | Student Team |
+| Ephrem Tamirat | ETS 0570/18 | Scrum Master and Developer | Proctor Team |
+| Estifanos Abebe | ETS 0582/18 | Developer | Proctor Team |
